@@ -1,0 +1,9 @@
+{
+	"replace": false,
+	"values": [
+		{
+			"id": "agricraft:crop",
+			"required": false
+		}
+	]
+}
