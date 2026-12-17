@@ -69,6 +69,9 @@ dependencies {
 	// Create: Integrated Farming (optional) - only needed to compile the Vacuum Harvester compat mixin
 	// (agricraft-cif.mixins.json, applied only when the mod is installed).
 	modCompileOnly("maven.modrinth:create-integrated-farming:$cif_version") { transitive = false }
+	// Occultism (optional) - only needed to compile the Foliot Farmer compat mixin
+	// (agricraft-occultism.mixins.json, applied only when the mod is installed).
+	modCompileOnly("maven.modrinth:occultism:$occultism_version") { transitive = false }
 }
 
 shadowJar {

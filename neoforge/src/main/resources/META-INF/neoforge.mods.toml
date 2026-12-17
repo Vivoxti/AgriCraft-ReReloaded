@@ -55,6 +55,10 @@ config = "agricraft-cif.mixins.json"
 [[mixins]]
 config = "agricraft-jei.mixins.json"
 
+# Occultism compat (Foliot Farmer harvests AgriCraft crops). The config plugin skips it when Occultism is absent.
+[[mixins]]
+config = "agricraft-occultism.mixins.json"
+
 [[dependencies.agricraft]]
 modId="create"
 type="optional"
