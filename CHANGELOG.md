@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.21.1-4.0.31
+
+### Added
+
+- Pitcher Plant: the vanilla pitcher plant is now an AgriCraft crop, planted on crop sticks from a Pitcher Pod. It has 8 growth stages, yields cyan dye (1 to 2, 75% chance), and the Plant Clipper gives a Pitcher Plant flower 50% of the time. It grows in summer, at light 10 or higher, on wet, slightly acidic, nutrient-rich soil. It can also be bred by crossing a Torchflower with a Blue Orchid (50% mutation chance).
+- Occultism compatibility (NeoForge) ([#10](https://github.com/Vivoxti/AgriCraft-ReReloaded/issues/10)): the Foliot Farmer now harvests AgriCraft crops, on crop sticks or planted directly. Mature plants give their normal genetic harvest products and return to the species' post-harvest stage; crop sticks, seeds and unripe plants are left untouched. Before, the farmer ignored AgriCraft crops entirely.
+
+### Fixed
+
+- With FTB Ultimine installed, the Plant Clipper and the rakes work on fully grown AgriCraft crops again. Ultimine's single-crop harvesting took every right click on a mature crop, whatever the player held, so the clipper harvested instead of clipping and the rakes harvested instead of removing weeds. AgriCraft crops are now in Ultimine's `ftbultimine:single_crop_harvesting_blacklist` tag; an empty-hand right click still harvests through AgriCraft, and Ultimine's mass harvesting with its key held is unchanged.
+
 ## 1.21.1-4.0.30
 
 ### Added
