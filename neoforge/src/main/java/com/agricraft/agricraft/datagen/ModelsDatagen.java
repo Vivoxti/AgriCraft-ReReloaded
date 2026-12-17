@@ -69,6 +69,14 @@ public class ModelsDatagen {
 		with4TexturesIn8stage(m, "orange_tulip", "agricraft:crop/crop_hash", "agricraft:plant/orange_tulip");
 		with4TexturesIn8stage(m, "oxeye_daisy", "agricraft:crop/crop_hash", "agricraft:plant/oxeye_daisy");
 		with4TexturesIn8stage(m, "pink_tulip", "agricraft:crop/crop_hash", "agricraft:plant/pink_tulip");
+		m.withExistingParent("pitcher_plant_stage0", "agricraft:crop/crop_cross").texture("crop", "minecraft:block/pitcher_crop_bottom_stage_1");
+		m.withExistingParent("pitcher_plant_stage1", "agricraft:crop/crop_cross").texture("crop", "minecraft:block/pitcher_crop_bottom_stage_1");
+		m.withExistingParent("pitcher_plant_stage2", "agricraft:crop/crop_cross").texture("crop", "minecraft:block/pitcher_crop_bottom_stage_2");
+		m.withExistingParent("pitcher_plant_stage3", "agricraft:crop/crop_cross").texture("crop", "minecraft:block/pitcher_crop_bottom_stage_2");
+		m.withExistingParent("pitcher_plant_stage4", "agricraft:crop/tall_crop_cross").texture("crop", "minecraft:block/pitcher_crop_bottom_stage_3").texture("crop_top", "minecraft:block/pitcher_crop_top_stage_3");
+		m.withExistingParent("pitcher_plant_stage5", "agricraft:crop/tall_crop_cross").texture("crop", "minecraft:block/pitcher_crop_bottom_stage_3").texture("crop_top", "minecraft:block/pitcher_crop_top_stage_3");
+		m.withExistingParent("pitcher_plant_stage6", "agricraft:crop/tall_crop_cross").texture("crop", "minecraft:block/pitcher_crop_bottom_stage_3").texture("crop_top", "minecraft:block/pitcher_crop_top_stage_3");
+		m.withExistingParent("pitcher_plant_stage7", "agricraft:crop/tall_crop_cross").texture("crop", "minecraft:block/pitcher_crop_bottom_stage_4").texture("crop_top", "minecraft:block/pitcher_crop_top_stage_4");
 		with4TexturesIn8stage(m, "poppy", "agricraft:crop/crop_hash", "agricraft:plant/poppy");
 		with4TexturesIn8stage(m, "potato", "agricraft:crop/crop_hash", "minecraft:block/potatoes");
 		m.withExistingParent("pumpkin_stage0", "agricraft:crop/crop_hash").texture("crop", "agricraft:plant/pumpkin_stage0");
@@ -122,6 +130,7 @@ public class ModelsDatagen {
 				.forEach(name -> m.withExistingParent(name, "minecraft:item/generated").texture("layer0", "agricraft:seed/" + name));
 		m.withExistingParent("beetroot", "minecraft:item/beetroot_seeds");
 		m.withExistingParent("melon", "minecraft:item/melon_seeds");
+		m.withExistingParent("pitcher_plant", "minecraft:item/pitcher_pod");
 		m.withExistingParent("pumpkin", "minecraft:item/pumpkin_seeds");
 		m.withExistingParent("torchflower", "minecraft:item/torchflower_seeds");
 		m.withExistingParent("wheat", "minecraft:item/wheat_seeds");
