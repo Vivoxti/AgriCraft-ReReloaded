@@ -34,8 +34,12 @@ The magnifying glass reveals both alleles. A trowel moves a planting with its ge
 
 Use [Genes and Balance](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/Genes-and-Balance) to plan for higher yield, faster growth, wider soil tolerance or more reliable breeding. Good soil still matters; high Growth cannot make an unsuitable location fertile. For a large farm, add [irrigation](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/Soil-Irrigation-and-Greenhouses) and select a compatible harvesting machine from the [module index](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/Compatibility-Overview).
 
-Some decorative plants have no convertible seed item. Obtain them through the documented mutation recipes instead. Different species do not automatically cross into a third species: a matching recipe must exist.
+Some decorative plants have no convertible seed item. Obtain them through the documented mutation recipes instead.
+
+**Pitcher Plant.** Since 4.0.31 the vanilla pitcher plant is an AgriCraft crop. Plant a Pitcher Pod on crop sticks, or breed one by crossing a Torchflower with a Blue Orchid (50% mutation chance). It has 8 growth stages and grows in summer, at light 10 or higher, on wet, slightly acidic, nutrient-rich soil. Harvesting gives cyan dye (1 to 2, 75% chance per trial) and returns the plant to stage 4; the clipper gives a Pitcher Plant flower 50% of the time.
+
+**FTB Ultimine.** Since 4.0.31 the clipper and the rakes work on mature AgriCraft crops with FTB Ultimine installed; before, Ultimine's single-crop harvesting harvested the plant instead. An empty-hand right click still harvests through AgriCraft. Different species do not automatically cross into a third species: a matching recipe must exist.
 
 ## Basis of this guide
 
-Defaults refer to AgriCraft ReReloaded **4.0.30**, Minecraft **1.21.1**. Modpacks can override data and settings. [Core settings](https://github.com/Vivoxti/AgriCraft-ReReloaded/blob/6d6935f09e749923566ff0de3d0c76e0da5b3c4c/common/src/main/java/com/agricraft/agricraft/api/config/CoreConfig.java) · [Breeding rules](https://github.com/Vivoxti/AgriCraft-ReReloaded/blob/6d6935f09e749923566ff0de3d0c76e0da5b3c4c/common/src/main/java/com/agricraft/agricraft/api/genetic/AgriCrossBreedEngine.java).
+Defaults refer to AgriCraft ReReloaded **4.0.31**, Minecraft **1.21.1**. Modpacks can override data and settings. [Core settings](https://github.com/Vivoxti/AgriCraft-ReReloaded/blob/6d6935f09e749923566ff0de3d0c76e0da5b3c4c/common/src/main/java/com/agricraft/agricraft/api/config/CoreConfig.java) · [Breeding rules](https://github.com/Vivoxti/AgriCraft-ReReloaded/blob/6d6935f09e749923566ff0de3d0c76e0da5b3c4c/common/src/main/java/com/agricraft/agricraft/api/genetic/AgriCrossBreedEngine.java).

@@ -1,6 +1,6 @@
 # Version scope and evidence
 
-These English player guides describe **AgriCraft ReReloaded 4.0.30** for **Minecraft 1.21.1**. They were first written for 4.0.20; features added since then name the release that introduced them, and each release's own verification is in [docs/releases](https://github.com/Vivoxti/AgriCraft-ReReloaded/tree/1.21.1/docs/releases). They explain observable farming behavior and its tradeoffs rather than promise features from unfinished adapters or transfer every source-mod mechanic to converted plants.
+These English player guides describe **AgriCraft ReReloaded 4.0.31** for **Minecraft 1.21.1**. They were first written for 4.0.20; features added since then name the release that introduced them, and each release's own verification is in [docs/releases](https://github.com/Vivoxti/AgriCraft-ReReloaded/tree/1.21.1/docs/releases). They explain observable farming behavior and its tradeoffs rather than promise features from unfinished adapters or transfer every source-mod mechanic to converted plants.
 
 ## How the numbers were checked
 

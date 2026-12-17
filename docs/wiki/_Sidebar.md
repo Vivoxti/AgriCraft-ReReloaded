@@ -26,6 +26,7 @@
 
 - [Create](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/Create)
 - [Industrial Foregoing](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/Industrial-Foregoing)
+- [Occultism](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/Occultism)
 - [PneumaticCraft](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/PneumaticCraft)
 
 **Information and settings**

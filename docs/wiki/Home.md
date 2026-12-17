@@ -1,6 +1,6 @@
 # AgriCraft ReReloaded player wiki
 
-Welcome to the English player guide for **AgriCraft ReReloaded 4.0.30**, Minecraft **1.21.1**. Find a mod, plan its farm, compare gene bonuses and check the exact support limits for your loader.
+Welcome to the English player guide for **AgriCraft ReReloaded 4.0.31**, Minecraft **1.21.1**. Find a mod, plan its farm, compare gene bonuses and check the exact support limits for your loader.
 
 ## Start here
 
@@ -27,7 +27,7 @@ The six conversion packs are included in both AgriCraft builds; each still requi
 
 ## Automate and inspect
 
-Use [Create](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/Create), [Industrial Foregoing Plant Gatherer](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/Industrial-Foregoing) or [PneumaticCraft drones](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/PneumaticCraft) for documented NeoForge harvesting routes. Their articles explain readiness, output collection and the native Starfield boundaries.
+Use [Create](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/Create), [Industrial Foregoing Plant Gatherer](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/Industrial-Foregoing), [Occultism's Foliot Farmer](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/Occultism) or [PneumaticCraft drones](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/PneumaticCraft) for documented NeoForge harvesting routes. Their articles explain readiness, output collection and the native Starfield boundaries.
 
 For information, use [JEI](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/JEI) / [EMI](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/EMI) for ordinary crop planning and [Jade](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/Jade), [WTHIT](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/WTHIT) or [The One Probe](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/The-One-Probe) for their supported live inspection views. [Resourceful Config](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/Resourceful-Config) and [Mod Menu](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/Mod-Menu) explain settings access.
 

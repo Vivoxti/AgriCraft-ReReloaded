@@ -1,6 +1,6 @@
 # Crop packs and seed conversion
 
-AgriCraft includes six compatibility crop packs in **both** release archives (checked in 4.0.20; the pack data is unchanged through 4.0.30). Their data was compared between the NeoForge and Fabric JARs and is identical. This describes pack availability, not a promise that every source mod has a release for both loaders. You still need a compatible version of the source mod and any relevant addons.
+AgriCraft includes six compatibility crop packs in **both** release archives (checked in 4.0.20; the pack data is unchanged through 4.0.31). Their data was compared between the NeoForge and Fabric JARs and is identical. This describes pack availability, not a promise that every source mod has a release for both loaders. You still need a compatible version of the source mod and any relevant addons.
 
 | Pack | Crop definitions | Species mutation recipes | New soils | Fertilizers |
 |---|---:|---:|---:|---:|
@@ -35,4 +35,4 @@ Recipes can depend on plants from another pack. If a parent species is unavailab
 
 Automatic compatibility pack registration is enabled by `core.register_packs_by_default=true` when the corresponding source mod is present. The crop data and its resource models must both be available. Custom datapacks can override these defaults, so server-specific documentation takes precedence over the tables here.
 
-Some definitions contain season tags. As of 4.0.30 the [Serene Seasons](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/Serene-Seasons) and [Fabric Seasons](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/Fabric-Seasons) adapters report unrestricted seasons. Do not treat the authored tags as an active external-calendar restriction. Native Starfield has its own functioning seasonal model and is not one of these conversion packs.
+Some definitions contain season tags. As of 4.0.31 the [Serene Seasons](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/Serene-Seasons) and [Fabric Seasons](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/Fabric-Seasons) adapters report unrestricted seasons. Do not treat the authored tags as an active external-calendar restriction. Native Starfield has its own functioning seasonal model and is not one of these conversion packs.

@@ -1,6 +1,6 @@
 # Compatibility overview
 
-This is the player index for **AgriCraft ReReloaded 4.0.30**, Minecraft **1.21.1**. Each module page describes the farming loop, balance, practical setup and support limits. Defaults can be changed by a server's datapacks and configuration.
+This is the player index for **AgriCraft ReReloaded 4.0.31**, Minecraft **1.21.1**. Each module page describes the farming loop, balance, practical setup and support limits. Defaults can be changed by a server's datapacks and configuration.
 
 ## Crop conversion packs
 
@@ -22,6 +22,7 @@ All six packs are included in both AgriCraft archives. This does **not** make a 
 | [Starfield Pastoral](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/Starfield-Pastoral) | NeoForge; exact 0.6.3fix1 | 50 native seed types, inherited genes, tools, irrigation and production heredity; keeps the native calendar |
 | [Create](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/Create) | NeoForge | Mechanical Harvester route for ordinary crop blocks and supported native Starfield crops; Create: Integrated Farming Vacuum Harvester |
 | [Industrial Foregoing](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/Industrial-Foregoing) | NeoForge | Plant Gatherer harvesting, with normal machine costs and work rules |
+| [Occultism](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/Occultism) | NeoForge | Foliot Farmer harvests ready crops (since 4.0.31); it only picks up seed- and crop-tagged items |
 | [PneumaticCraft](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/PneumaticCraft) | NeoForge | Drone harvest handler; pickup and delivery must be programmed separately |
 
 Converted crops and native Starfield do not use the same Gain/Growth balance. Ordinary Gain reaches four produce trials; native Starfield Gain doubles primary quantity at the maximum. Read their own guides before planning throughput.
@@ -40,7 +41,7 @@ Plugin inclusion and entrypoints are supported by archive/source inspection. The
 
 ## Settings and current limitations
 
-| Module | Status in 4.0.30 |
+| Module | Status in 4.0.31 |
 |---|---|
 | [Resourceful Config](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/Resourceful-Config) | Required on both loaders; supplies AgriCraft configuration |
 | [Mod Menu](https://github.com/Vivoxti/AgriCraft-ReReloaded/wiki/Mod-Menu) | Optional Fabric entry into the settings screen |

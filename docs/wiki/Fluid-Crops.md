@@ -1,6 +1,6 @@
 # Crops in water, lava and other fluids
 
-Crop sticks can stand in a fluid. Most plants must stay dry, but some need a fluid around them: kelp, seagrass and sea pickles grow in water, Nethereed grows in lava, and Farmer's Delight rice grows in water. Since **4.0.30** a modpack can add fluids from other mods too, so a magical crop can, say, grow only in quicksilver.
+Crop sticks can stand in a fluid. Most plants must stay dry, but some need a fluid around them: kelp, seagrass and sea pickles grow in water, Nethereed grows in lava, and Farmer's Delight rice grows in water. Since **4.0.31** a modpack can add fluids from other mods too, so a magical crop can, say, grow only in quicksilver.
 
 ## Submerging crop sticks
 
@@ -67,4 +67,4 @@ Out of the box, crop sticks hold only water and lava. To make a crop that grows 
 
 ## Basis of this guide
 
-Behaviour refers to AgriCraft ReReloaded **4.0.30**, Minecraft **1.21.1**. Modpacks can override data and settings. [Growth condition for fluids](https://github.com/Vivoxti/AgriCraft-ReReloaded/blob/4.0.30/common/src/main/java/com/agricraft/agricraft/api/requirement/AgriGrowthConditionRegistry.java) · [Extra crop-stick fluids](https://github.com/Vivoxti/AgriCraft-ReReloaded/blob/4.0.30/common/src/main/java/com/agricraft/agricraft/common/block/CropFluids.java).
+Behaviour refers to AgriCraft ReReloaded **4.0.31**, Minecraft **1.21.1**. Modpacks can override data and settings. [Growth condition for fluids](https://github.com/Vivoxti/AgriCraft-ReReloaded/blob/4.0.30/common/src/main/java/com/agricraft/agricraft/api/requirement/AgriGrowthConditionRegistry.java) · [Extra crop-stick fluids](https://github.com/Vivoxti/AgriCraft-ReReloaded/blob/4.0.30/common/src/main/java/com/agricraft/agricraft/common/block/CropFluids.java).
